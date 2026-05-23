@@ -1,0 +1,10 @@
+beautifulsoup4
+langchain-community
+langchain-core
+langchain-openai
+langchain-qdrant
+langchain-text-splitters
+python-dotenv
+qdrant-client
+requests
+trafilatura
